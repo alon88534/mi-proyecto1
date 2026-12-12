@@ -16,6 +16,13 @@ const caras = {
     <rect x="-26" y="20" width="52" height="22" rx="6" fill="#fff" ${K} stroke-width="4"/>
     <path d="M-26 31 H26 M-13 20 V42 M0 20 V42 M13 20 V42" stroke="#111" stroke-width="3"/>
     <path d="M58 -40 Q50 -24 58 -18 Q66 -24 58 -40 Z" fill="#7cc8ff" stroke="#111" stroke-width="3"/>`,
+  habla: `
+    <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+    <ellipse cx="0" cy="32" rx="12" ry="10" fill="#111"/>`,
+  sorpresa_habla: `
+    <circle cx="-24" cy="-4" r="17" fill="#fff" ${K} stroke-width="4"/><circle cx="-24" cy="-2" r="6" fill="#111"/>
+    <circle cx="24" cy="-4" r="17" fill="#fff" ${K} stroke-width="4"/><circle cx="24" cy="-2" r="6" fill="#111"/>
+    <ellipse cx="0" cy="34" rx="16" ry="20" fill="#111"/>`,
   sorpresa: `
     <circle cx="-24" cy="-4" r="17" fill="#fff" ${K} stroke-width="4"/><circle cx="-24" cy="-2" r="6" fill="#111"/>
     <circle cx="24" cy="-4" r="17" fill="#fff" ${K} stroke-width="4"/><circle cx="24" cy="-2" r="6" fill="#111"/>

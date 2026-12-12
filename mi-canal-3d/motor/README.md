@@ -11,7 +11,14 @@ Piezas separadas para montar escenas 3D verticales (9:16, 30 cuadros/s) y reutil
 | Luz | `luz.js` | Ambientes de luz. `nocheConLampara`: luna por las persianas, lámpara cálida y relleno suave. La lámpara puede parpadear. |
 | Cámara | `camara.js` | Tomas por tiempo con curvas y puntos de paso para entrar volando. Nunca está del todo quieta. Ayudas: `acercar`, `alejar`, `deslizar` y `subir`. |
 | Utilidades | `utiles.js` | Cajas, cilindros, carteles con texto dentro del mundo y rayos de luz visibles. |
-| Grabar | `grabar.js` | Pasa una escena a MP4. |
+| Diseño del portero | `personajes/portero.js` | Gorra azul, uniforme burdeos y llavero enorme. Caras: `normal`, `parpadeo`, `habla`, `nervioso`, `nervioso_habla` y `sorpresa`. |
+| Lugar 2 | `lugares/edificio.js` | Edificio Alba en un solo mundo continuo: calle y fachada → puerta → portería → ascensor. Tiene 13 rincones, puertas animadas y textos dentro del mundo. |
+| Luz 2 | `luz.js` → `edificioNoche` | Luna, farolas, lámpara de techo, apliques y luz del ascensor. |
+| Subtítulos | `letras.js` | Modo `palabras` (1–2 palabras a 2/3 de la altura, estilo del canal) o modo `frases` (clásico). Letra Nunito (`fuentes/`, licencia OFL). |
+| Voz | `voz.py` | Guion JSON → narración WAV + tiempo de cada palabra. Usa Piper, sin internet (ver `voces/LEEME_voces.md`). |
+| Música | `musica.py` + `mezclar.sh` | Fondo de misterio original. La mezcla baja la música cuando habla la voz. |
+| Grabar | `grabar.js` | Pasa una escena a MP4 (`--audio`, `--lufs -14`, `--hoja`). |
+| Revisar un lugar | `fotos_rincones.js` | Saca una foto de cada rincón de un lugar en una sola hoja. |
 
 ## Cómo se arma una escena
 
@@ -29,7 +36,7 @@ cam.toma({ de: 0, a: 2, desde: 'general', hasta: acercar('general', 0.2) })
 
 Rincones de la oficina: `general`, `escritorio`, `periodico`, `lampara`, `tablero`, `puerta`, `ventana`, `ventanaFuera` y `techo`.
 
-Encuadres del personaje: `entero`, `medio` y `cara`. Para entrar volando por su lupa se usa `lupoPj.puntoDe('lupa', t)`.
+Encuadres del personaje: `entero`, `medio` y `cara`. Para entrar volando por su lupa se usa `lupoPj.puntoDe('lupa', t)` junto con `quieto(de, a)`. Para mover la boca: `hablar(de, a)`.
 
 ## Ver y grabar
 

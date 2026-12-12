@@ -1,0 +1,10 @@
+{ "velocidad": 0.9, "pausa": 0.12,
+  "frases": [
+    {"voz": "En este edificio no existe el piso trece.", "texto": "En este edificio no existe el piso 13."},
+    {"voz": "Pero alguien paga la luz de ese piso cada mes.", "texto": "Pero alguien paga la luz de ese piso cada mes."},
+    {"voz": "El portero se lo contó a Lupo.", "texto": "El portero se lo contó a Lupo."},
+    {"voz": "Cada mes llega la factura. Piso trece. Y siempre está pagada.", "texto": "—Cada mes llega la factura. Piso 13. Y siempre está pagada.", "quien": "personaje"},
+    {"voz": "Lupo subió en el ascensor.", "texto": "Lupo subió en el ascensor."},
+    {"voz": "Botones: once, doce, catorce.", "texto": "Botones: 11, 12, 14."},
+    {"voz": "Ni rastro del trece.", "texto": "Ni rastro del 13."}
+  ] }

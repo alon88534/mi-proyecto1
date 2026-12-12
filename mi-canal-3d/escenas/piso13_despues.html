@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>El piso 13 · DESPUÉS (corregido según la hoja de reglas)</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","motor/":"/mi-canal-3d/motor/"}}</script>
+</head><body>
+<script type="module">
+// MONTAJE CORREGIDO (después). Cambios frente al primer montaje:
+//  - 12 tomas (~1,3 s): algo nuevo cada 1-2 s (regla 6) y planos variados (regla 9).
+//  - La cámara siempre se mueve (regla 7) y entra volando por la puerta (regla 8).
+//  - Gancho visual en el cuadro 1: el directorio sin piso 13 (regla 3).
+//  - Reacción exagerada de Lupo y el portero hablando a la vista (regla 13).
+//  - Subtítulos de 1-2 palabras a 2/3 de la altura (reglas 18-19). Voz sin pausas + música bajita (20-21).
+import { crearMotor } from 'motor/nucleo.js';
+import { construirEdificio } from 'motor/lugares/edificio.js';
+import { edificioNoche } from 'motor/luz.js';
+import { crearPersonaje } from 'motor/personaje.js';
+import { lupo } from 'motor/personajes/lupo.js';
+import { portero } from 'motor/personajes/portero.js';
+import { crearCamara, acercar, alejar, deslizar, subir } from 'motor/camara.js';
+import { crearLetras } from 'motor/letras.js';
+
+const voz = await (await fetch('/mi-canal-3d/paso5_escena/voz_despues.json')).json();
+const F = voz.frases;
+const P = (txt) => voz.palabras.find((w) => w.texto.startsWith(txt)).t0; // cuándo se dice una palabra
+
+const m = crearMotor({ exposicion: 1.25 });
+const ed = construirEdificio(m);
+edificioNoche(m, ed.anclas);
+const s = ed.sitios, R = ed.rincones;
+const yo = await crearPersonaje(m, lupo, { x: s.frenteMostrador[0], z: s.frenteMostrador[1] });
+const port = await crearPersonaje(m, portero, { x: s.detrasMostrador[0], z: s.detrasMostrador[1], cara: 'nervioso' });
+
+// ---- Personajes ----
+port.hablar(F[3].t0, F[3].t1);
+const tSalto = P('siempre') + 0.05;
+yo.cara('sorpresa', tSalto).saltar(tSalto)
+  .caminar(F[4].t0 - 0.01, F[4].t0, s.anteAscensor)         // (fuera de cámara) ya está junto al ascensor
+  .cara('normal', F[4].t0).caminar(F[4].t0 + 0.05, F[4].t0 + 0.95, s.dentroAscensor)
+  .cara('nervioso', F[6].t0);
+
+// ---- Lugar ----
+ed.puerta((t) => Math.min(1, Math.max(0, (t - (F[2].t0 - 0.2)) / 0.6)));
+ed.ascensor((t) => (t < F[4].t0 + 1.0 ? 1 : Math.max(0, 1 - (t - (F[4].t0 + 1.0)) / 0.45)));
+ed.boton14((t) => t > P('14'));
+
+// ---- Tomas (12) ----
+const cam = crearCamara(m, R);
+const plantaY = ed.alturaPlanta(13) + 1.5;
+const tRev = 1.15;                    // del directorio a la fachada
+const tPiso = F[1].t0 + 1.25;         // de la planta encendida al contador
+const tFac = P('factura') - 0.1;      // insert de la factura
+const tLupo = P('siempre') - 0.35;    // reacción de Lupo
+const tCara = F[6].t0, tHueco = F[6].t0 + 0.55, fin = voz.duracion + 0.05;
+const dosPlano = { pos: [0.95, 1.62, -0.75], mira: [-1.45, 1.25, -3.1] };
+const caraPortero = { pos: [-2.05, 1.3, -2.05], mira: [-2.5, 1.18, -3.5] };
+
+cam.toma({ de: 0, a: tRev, desde: alejar('directorio', 0.25), hasta: acercar('directorio', 0.15), curva: 'lineal' })
+   .toma({ de: tRev, a: F[1].t0, desde: R.directorio, por: [{ pos: [2.6, 3.5, 7], mira: [1.0, 9, 0] }],
+           hasta: { pos: [1.6, 22, 27], mira: [0, plantaY, 0] }, curva: 'suave' })          // vuela hacia atrás y arriba
+   .toma({ de: F[1].t0, a: tPiso, desde: { pos: [1.4, plantaY, 13], mira: [0, plantaY, 0] }, hasta: { pos: [0.5, plantaY, 5.5], mira: [0, plantaY, 0] }, curva: 'frenada' })
+   .toma({ de: tPiso, a: F[2].t0, desde: R.contadores, hasta: R.contador13, curva: 'suave' })
+   .toma({ de: F[2].t0, a: F[3].t0, desde: R.entrada, por: [{ pos: [0.1, 1.65, 0.6], mira: [-0.3, 1.45, -3] }], hasta: dosPlano, curva: 'suave' }) // entra volando por la puerta
+   .toma({ de: F[3].t0, a: tFac, desde: deslizar(caraPortero, 0.25), hasta: acercar(deslizar(caraPortero, -0.1), 0.4), curva: 'lineal' })
+   .toma({ de: tFac, a: tLupo, desde: deslizar(R.factura, -0.12), hasta: acercar(deslizar(R.factura, 0.08), 0.45), curva: 'lineal' })
+   .toma({ de: tLupo, a: F[4].t0, desde: yo.encuadre(tLupo, 'medio', { lado: 0.7 }), hasta: acercar(yo.encuadre(tLupo, 'medio', { lado: -0.1 }), 0.2), curva: 'suave' })
+   .toma({ de: F[4].t0, a: F[5].t0, desde: alejar('ascensorFuera', 0.25), hasta: acercar('ascensorFuera', 0.2), curva: 'lineal' })
+   .toma({ de: F[5].t0, a: tCara, desde: subir('botonera', -0.25), hasta: subir('botonera', 0.3), curva: 'suave' })  // sube por los botones
+   .toma({ de: tCara, a: tHueco, desde: yo.encuadre(tCara + 0.3, 'cara', { lado: -0.1 }), hasta: acercar(yo.encuadre(tCara + 0.3, 'cara', { lado: -0.1 }), 0.4), curva: 'lineal' })
+   .toma({ de: tHueco, a: fin, desde: alejar('hueco', 0.3), hasta: acercar('hueco', 0.45), curva: 'lineal' }); // el hueco donde estaba el 13
+
+await crearLetras(m, voz, { modo: 'palabras' });
+
+window.duracion = fin;
+window.cortes = cam.cortes();
+window.pintar = (t) => m.pintar(t);
+window.pintar(0);
+window.listo = true;
+if (!navigator.webdriver) m.reproducir(window.duracion);
+</script></body></html>

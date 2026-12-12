@@ -1,7 +1,7 @@
 // Servidor local mínimo: sirve la carpeta del proyecto para abrir las escenas en el navegador.
 const http = require('http'), fs = require('fs'), path = require('path');
 const raiz = path.resolve(__dirname, '../..');
-const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.png': 'image/png', '.json': 'application/json' };
+const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.png': 'image/png', '.json': 'application/json', '.ttf': 'font/ttf', '.wav': 'audio/wav' };
 function servir(puerto = 0) {
   return new Promise((ok) => {
     const s = http.createServer((q, r) => {

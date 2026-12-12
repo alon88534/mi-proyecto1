@@ -34,7 +34,7 @@ export async function crearPersonaje(motor, diseno, { x = 0, z = 0, alto = 1.7, 
   plano.castShadow = true;
   const grupo = new THREE.Group(); grupo.add(plano); scene.add(grupo);
 
-  const acc = { caras: [{ en: -Infinity, cara }], saltos: [], caminatas: [], miradas: [{ en: -Infinity, lado: 1 }], quietos: [] };
+  const acc = { caras: [{ en: -Infinity, cara }], saltos: [], caminatas: [], miradas: [{ en: -Infinity, lado: 1 }], quietos: [], hablas: [] };
   const ultimo = (lista, t) => lista.filter((a) => a.en <= t).at(-1);
 
   const p = {
@@ -48,6 +48,8 @@ export async function crearPersonaje(motor, diseno, { x = 0, z = 0, alto = 1.7, 
     caminar(de, a, hasta) { acc.caminatas.push({ de, a, hasta }); acc.caminatas.sort((m, n) => m.de - n.de); return p; },
     /** Mira hacia la derecha (1) o la izquierda (-1) de la pantalla. */
     mirarA(lado, en) { acc.miradas.push({ en, lado }); acc.miradas.sort((a, b) => a.en - b.en); return p; },
+    /** Mueve la boca entre `de` y `a` (usa la cara '<actual>_habla' si existe, si no 'habla'). */
+    hablar(de, a) { acc.hablas.push([de, a]); return p; },
     /** Deja de girar hacia la cámara entre `de` y `a` (mira de frente, +z). Útil para entrar volando por la lupa. */
     quieto(de, a) { acc.quietos.push([de, a]); return p; },
     /** Dónde está en el segundo t (sin dibujar). */
@@ -96,7 +98,10 @@ export async function crearPersonaje(motor, diseno, { x = 0, z = 0, alto = 1.7, 
     plano.scale.set(sx * ultimo(acc.miradas, t).lado, sy, 1);
     // cara (+ parpadeo automático cada ~3 s cuando está normal)
     let c = ultimo(acc.caras, t).cara;
-    if (parpadear && c === 'normal' && (t % 3.1) > 2.98) c = 'parpadeo';
+    if (parpadear && c === 'normal' && (t % 3.1) > 2.98 && texturas.parpadeo) c = 'parpadeo';
+    if (acc.hablas.some(([de, a]) => t >= de && t < a) && Math.floor(t * 9) % 2 === 0) {
+      c = texturas[c + '_habla'] ? c + '_habla' : (c === 'normal' && texturas.habla ? 'habla' : c);
+    }
     if (material.map !== texturas[c]) { material.map = texturas[c]; sombraMat.map = texturas[c]; material.needsUpdate = sombraMat.needsUpdate = true; }
   });
   return p;

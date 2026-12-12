@@ -4,27 +4,34 @@
 import * as THREE from 'three';
 import { herramientas } from './utiles.js';
 
-export function crearMotor({ ancho = 1080, alto = 1920, contenedor = document.body } = {}) {
+export function crearMotor({ ancho = 1080, alto = 1920, contenedor = document.body, exposicion = 1 } = {}) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1);
   renderer.setSize(ancho, alto);
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = exposicion;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.domElement.style.cssText = 'height:100vh;width:auto;display:block;margin:auto';
   contenedor.appendChild(renderer.domElement);
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(52, ancho / alto, 0.02, 200);
-  const tareas = [];
+  const tareas = [], capas = [];
 
   const motor = {
     THREE, renderer, scene, camera, ancho, alto,
     /** Registra algo que se actualiza en cada cuadro: fn(t). */
     alCuadro(fn) { tareas.push(fn); },
     /** Coloca todo en el segundo t y dibuja. */
-    pintar(t) { for (const f of tareas) f(t); renderer.render(scene, camera); },
+    pintar(t) {
+      for (const f of tareas) f(t);
+      renderer.autoClear = true; renderer.render(scene, camera);
+      renderer.autoClear = false; for (const c of capas) renderer.render(c.scene, c.camera); // capas encima (subtítulos)
+    },
+    /** Añade una capa que se dibuja encima del 3D (p. ej. subtítulos). */
+    agregarCapa(sc, cam) { capas.push({ scene: sc, camera: cam }); },
     /** Reproduce en tiempo real en el navegador (para mirar, no para grabar). */
     reproducir(duracion = Infinity) {
       const inicio = performance.now();

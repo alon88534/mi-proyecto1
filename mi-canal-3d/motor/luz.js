@@ -30,3 +30,23 @@ export function nocheConLampara(m, anclas, { luna = 55, lampara = 9, relleno = 4
     parpadeo(de, a) { cortes.push([de, a]); return this; },
   };
 }
+
+// ---------------------------------------------------------------------------
+// edificioNoche: calle de noche (luna fría + farolas cálidas) y portería/ascensor cálidos.
+// Usa las anclas de lugares/edificio.js. Solo 2 luces con sombra, para que grabe rápido.
+export function edificioNoche(m, anclas, { luna = 0.9, farola = 30, techo = 40, aplique = 3.5, cabina = 10, cielo = 0.5 } = {}) {
+  const { scene } = m;
+  const ambiente = new THREE.HemisphereLight(0x5a6fb0, 0x2a1c12, cielo); scene.add(ambiente);
+  const l = new THREE.DirectionalLight(0x9fb8ff, luna);
+  l.position.set(...anclas.luna.pos); l.target.position.set(...anclas.luna.objetivo);
+  conSombra(l, 2048); Object.assign(l.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 120 });
+  scene.add(l, l.target);
+  const farolas = anclas.farolas.map((p) => { const f = new THREE.PointLight(0xffc46b, farola, 12, 1.6); f.position.set(...p); scene.add(f); return f; });
+  const techoL = conSombra(new THREE.SpotLight(0xffe0a8, techo, 14, 1.15, 0.7, 1.3), 1024);
+  techoL.position.set(...anclas.techo.pos); techoL.target.position.set(...anclas.techo.objetivo); scene.add(techoL, techoL.target);
+  const apliques = anclas.apliques.map((p) => { const a = new THREE.PointLight(0xffb867, aplique, 5, 1.6); a.position.set(...p); scene.add(a); return a; });
+  const cab = new THREE.PointLight(0xffe6b8, cabina, 4, 1.4); cab.position.set(...anclas.cabina.pos); scene.add(cab);
+  const bot = new THREE.PointLight(0xffe6b8, cabina * 0.5, 1.6, 1.5); bot.position.set(...anclas.botonera.pos); scene.add(bot);
+  const mostr = new THREE.PointLight(0xffb347, 2.5, 3, 1.5); mostr.position.set(...anclas.lamparaMostrador.pos); scene.add(mostr);
+  return { ambiente, luna: l, farolas, techo: techoL, apliques, cabina: cab, mostrador: mostr };
+}

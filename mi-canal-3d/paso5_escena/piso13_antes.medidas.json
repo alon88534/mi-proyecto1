@@ -1,0 +1,144 @@
+{
+ "video": "piso13_antes.360.mp4",
+ "duracion": 15.6,
+ "n_tomas": 7,
+ "toma_media": 2.23,
+ "toma_mediana": 1.97,
+ "toma_min": 1.23,
+ "toma_max": 4.6,
+ "tomas": [
+  {
+   "inicio": 0.0,
+   "dura": 2.23,
+   "tipo": "casi fija",
+   "desplaz_px": [
+    0,
+    0
+   ],
+   "zoom_total": 1.0,
+   "temblor": 0.0,
+   "actividad": 0.0,
+   "brillo": 0.11,
+   "saturacion": 0.69,
+   "color_medio_rgb": [
+    19,
+    16,
+    20
+   ]
+  },
+  {
+   "inicio": 2.23,
+   "dura": 2.47,
+   "tipo": "casi fija",
+   "desplaz_px": [
+    0,
+    0
+   ],
+   "zoom_total": 1.0,
+   "temblor": 0.0,
+   "actividad": 0.0,
+   "brillo": 0.2,
+   "saturacion": 0.6,
+   "color_medio_rgb": [
+    47,
+    41,
+    32
+   ]
+  },
+  {
+   "inicio": 4.7,
+   "dura": 1.67,
+   "tipo": "casi fija",
+   "desplaz_px": [
+    0,
+    0
+   ],
+   "zoom_total": 1.0,
+   "temblor": 0.0,
+   "actividad": 0.38,
+   "brillo": 0.47,
+   "saturacion": 0.42,
+   "color_medio_rgb": [
+    119,
+    94,
+    74
+   ]
+  },
+  {
+   "inicio": 6.37,
+   "dura": 4.6,
+   "tipo": "casi fija",
+   "desplaz_px": [
+    0,
+    0
+   ],
+   "zoom_total": 1.0,
+   "temblor": 0.0,
+   "actividad": 0.63,
+   "brillo": 0.33,
+   "saturacion": 0.77,
+   "color_medio_rgb": [
+    82,
+    51,
+    31
+   ]
+  },
+  {
+   "inicio": 10.97,
+   "dura": 1.43,
+   "tipo": "paneo/travelling suave",
+   "desplaz_px": [
+    -52,
+    64
+   ],
+   "zoom_total": 1.0,
+   "temblor": 1.95,
+   "actividad": 4.47,
+   "brillo": 0.29,
+   "saturacion": 0.51,
+   "color_medio_rgb": [
+    73,
+    58,
+    45
+   ]
+  },
+  {
+   "inicio": 12.4,
+   "dura": 1.97,
+   "tipo": "paneo/travelling fuerte",
+   "desplaz_px": [
+    -12,
+    184
+   ],
+   "zoom_total": 0.97,
+   "temblor": 0.8,
+   "actividad": 1.82,
+   "brillo": 0.52,
+   "saturacion": 0.71,
+   "color_medio_rgb": [
+    132,
+    95,
+    55
+   ]
+  },
+  {
+   "inicio": 14.37,
+   "dura": 1.23,
+   "tipo": "alejamiento (pull-out)",
+   "desplaz_px": [
+    0,
+    -16
+   ],
+   "zoom_total": 0.927,
+   "temblor": 0.0,
+   "actividad": 2.61,
+   "brillo": 0.64,
+   "saturacion": 0.25,
+   "color_medio_rgb": [
+    162,
+    150,
+    138
+   ]
+  }
+ ]
+}

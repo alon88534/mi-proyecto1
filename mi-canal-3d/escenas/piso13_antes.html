@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>El piso 13 · ANTES (primer montaje)</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","motor/":"/mi-canal-3d/motor/"}}</script>
+</head><body>
+<script type="module">
+// PRIMER MONTAJE (antes): una toma por frase, cámara casi quieta, subtítulo de frase entera, voz con pausas.
+import { crearMotor } from 'motor/nucleo.js';
+import { construirEdificio } from 'motor/lugares/edificio.js';
+import { edificioNoche } from 'motor/luz.js';
+import { crearPersonaje } from 'motor/personaje.js';
+import { lupo } from 'motor/personajes/lupo.js';
+import { portero } from 'motor/personajes/portero.js';
+import { crearCamara } from 'motor/camara.js';
+import { crearLetras } from 'motor/letras.js';
+
+const voz = await (await fetch('/mi-canal-3d/paso5_escena/voz_antes.json')).json();
+const F = voz.frases; // tiempos de cada frase
+const m = crearMotor();
+const ed = construirEdificio(m);
+edificioNoche(m, ed.anclas);
+const s = ed.sitios;
+const yo = await crearPersonaje(m, lupo, { x: s.frenteMostrador[0], z: s.frenteMostrador[1] });
+const port = await crearPersonaje(m, portero, { x: s.detrasMostrador[0], z: s.detrasMostrador[1], cara: 'nervioso' });
+port.hablar(F[3].t0, F[3].t1);
+yo.caminar(F[4].t0, F[4].t1, s.dentroAscensor).cara('nervioso', F[6].t0);
+ed.ascensor((t) => (t < F[4].t1 ? 1 : 0));
+ed.boton14((t) => t > F[5].t0);
+
+const cam = crearCamara(m, ed.rincones);
+const R = ed.rincones;
+const fin = voz.duracion + 0.1;
+cam.toma({ de: 0, a: F[1].t0, desde: R.fachadaLejos, respira: 0.3 })
+   .toma({ de: F[1].t0, a: F[2].t0, desde: R.plantaMisterio, respira: 0.3 })
+   .toma({ de: F[2].t0, a: F[3].t0, desde: { pos: [0.6, 1.6, 0.3], mira: [-1.6, 1.2, -3.2] }, respira: 0.3 })
+   .toma({ de: F[3].t0, a: F[4].t0, desde: port.encuadre(F[3].t0, 'medio', { lado: 0.3 }), respira: 0.3 })
+   .toma({ de: F[4].t0, a: F[5].t0, desde: R.ascensorFuera, respira: 0.3 })
+   .toma({ de: F[5].t0, a: F[6].t0, desde: R.botonera, respira: 0.3 })
+   .toma({ de: F[6].t0, a: fin, desde: yo.encuadre(F[6].t0 + 0.5, 'cara', { lado: 0 }), respira: 0.3 });
+await crearLetras(m, voz, { modo: 'frases' });
+
+window.duracion = fin;
+window.pintar = (t) => m.pintar(t);
+window.pintar(0);
+window.listo = true;
+if (!navigator.webdriver) m.reproducir(window.duracion);
+</script></body></html>
