@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Demo del motor · Lupo en su oficina</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","motor/":"/mi-canal-3d/motor/"}}</script>
+</head><body>
+<script type="module">
+// Escena de prueba del motor (10 s): usa las 4 piezas por separado.
+import { crearMotor, curvas, limitar } from 'motor/nucleo.js';
+import { crearPersonaje } from 'motor/personaje.js';
+import { lupo } from 'motor/personajes/lupo.js';
+import { construirOficina } from 'motor/lugares/oficina.js';
+import { nocheConLampara } from 'motor/luz.js';
+import { crearCamara, acercar, alejar, deslizar } from 'motor/camara.js';
+
+const m = crearMotor();                                   // 1. núcleo
+const lugar = construirOficina(m);                        // 2. lugar
+const luz = nocheConLampara(m, lugar.anclas);             // 3. luz
+const yo = await crearPersonaje(m, lupo, { x: -0.25, z: 1.1, cara: 'normal' }); // 4. personaje
+const cam = crearCamara(m, lugar.rincones);               // 5. cámara
+
+// --- Lo que hace Lupo ---
+yo.cara('sorpresa', 2.8).saltar(2.8)
+  .cara('picaro', 5.6).quieto(5.6, 7.0)
+  .cara('nervioso', 8.7).caminar(8.7, 10, [0.05, 0.4]);
+luz.parpadeo(8.6, 9.3);
+
+// --- Persianas: abiertas al empezar, se cierran mientras la cámara se aleja ---
+lugar.persianas((t) => 1 - curvas.suave(limitar((t - 0.5) / 1.5)));
+
+// --- Tomas ---
+const lupa = yo.puntoDe('lupa', 6);
+const caraLupo = yo.puntoDe('cara', 6);
+cam.toma({ de: 0, a: 2.2, desde: acercar('ventana', 0.55), hasta: lugar.rincones.general, curva: 'suave' }) // la luna, y se aleja (vuelo)
+   .toma({ de: 2.2, a: 4.2, desde: yo.encuadre(2.2, 'medio', { lado: 0.35 }), hasta: yo.encuadre(4.2, 'medio', { lado: 0.05 }) }) // plano medio, deslizando
+   .toma({ de: 4.2, a: 5.6, desde: lugar.rincones.tablero, hasta: deslizar(lugar.rincones.tablero, -0.35) }) // primer plano del tablero
+   .toma({ de: 5.6, a: 7.0, desde: { pos: [caraLupo[0] + 0.1, caraLupo[1], caraLupo[2] + 1.15], mira: caraLupo }, // cara pícara y entra volando por la lupa
+           por: [{ pos: [lupa[0], lupa[1] + 0.03, lupa[2] + 0.75], mira: lupa }],
+           hasta: { pos: [lupa[0], lupa[1], lupa[2] + 0.06], mira: lupa }, curva: 'arranque' })
+   .toma({ de: 7.0, a: 8.6, desde: lugar.rincones.periodico, hasta: acercar(lugar.rincones.periodico, 0.3), curva: 'frenada', fov: 48, fovFinal: 40 }) // lo que ve por la lupa
+   .toma({ de: 8.6, a: 10, desde: alejar(lugar.rincones.general, -0.15), hasta: lugar.rincones.general }); // general: parpadea la luz
+
+window.duracion = 10;
+window.pintar = (t) => m.pintar(t);
+window.pintar(0);
+window.listo = true;
+if (!navigator.webdriver) m.reproducir(window.duracion);
+</script></body></html>
