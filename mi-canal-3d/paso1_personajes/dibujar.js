@@ -102,7 +102,7 @@ const cuerpo = {
 };
 
 const pj = [
-  { id: 'lupa', nombre: 'A · TOMÁS LUPA', rol: 'Detective de cosas raras', yo: 'él', fondo: '#f3e6cf',
+  { id: 'lupa', nombre: 'A · LUPO  ✔ elegido', rol: 'Detective de cosas raras', yo: 'él', fondo: '#f3e6cf',
     unico: 'Su lupa gigante: por ella vemos los detalles (primer plano de objetos).' },
   { id: 'pompon', nombre: 'B · POMPÓN', rol: 'Viajero curioso', yo: 'él', fondo: '#dff3f1',
     unico: 'Su bufanda eterna: siempre flota, aunque no haya viento.' },

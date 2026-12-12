@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1650" font-family="Arial Rounded MT Bold, Nunito, Arial, sans-serif">
 <rect width="100%" height="100%" fill="#fafafa"/>
-<text x="900" y="58" text-anchor="middle" font-size="40" font-weight="900" fill="#111">Paso 1 · Tres personajes candidatos</text><rect x="20" y="100" width="1760" height="500" rx="28" fill="#f3e6cf" stroke="#111" stroke-width="3"/><text x="60" y="156" font-size="38" font-weight="900" fill="#111">A · TOMÁS LUPA</text><text x="60" y="194" font-size="24" fill="#333">Detective de cosas raras</text><g transform="translate(300 560) scale(0.95)">
+<text x="900" y="58" text-anchor="middle" font-size="40" font-weight="900" fill="#111">Paso 1 · Tres personajes candidatos</text><rect x="20" y="100" width="1760" height="500" rx="28" fill="#f3e6cf" stroke="#111" stroke-width="3"/><text x="60" y="156" font-size="38" font-weight="900" fill="#111">A · LUPO  ✔ elegido</text><text x="60" y="194" font-size="24" fill="#333">Detective de cosas raras</text><g transform="translate(300 560) scale(0.95)">
     <ellipse cx="0" cy="6" rx="70" ry="12" fill="#000" opacity=".22"/>
     <path d="M-18 -92 L-22 0 M18 -92 L22 0 M-22 0 h-14 M22 0 h14" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M-40 -170 L-72 -108" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
