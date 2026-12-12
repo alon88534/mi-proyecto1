@@ -1,4 +1,8 @@
-# Estado de la investigación (12-dic-2026)
+# Estado de la investigación (12-dic-2026, actualizado)
+
+**Novedad:** el usuario subió 3 videos (~1 M de vistas c/u). Análisis en `analisis_3_videos.md`, reglas en `hoja_de_reglas.md`.
+Falta: videos con pocas vistas y 2 canales parecidos, para poder comparar.
+
 
 ## Lo que sí se hizo
 - Herramientas listas: Node 22, FFmpeg 6.1 (ya estaban), HyperFrames 0.10.38 y Three.js 0.187 (en esta carpeta), yt-dlp 2026.12.06.
