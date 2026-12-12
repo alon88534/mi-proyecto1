@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1650" font-family="Arial Rounded MT Bold, Nunito, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fafafa"/>
+<text x="900" y="58" text-anchor="middle" font-size="40" font-weight="900" fill="#111">Paso 1 · Tres personajes candidatos</text><rect x="20" y="100" width="1760" height="500" rx="28" fill="#f3e6cf" stroke="#111" stroke-width="3"/><text x="60" y="156" font-size="38" font-weight="900" fill="#111">A · TOMÁS LUPA</text><text x="60" y="194" font-size="24" fill="#333">Detective de cosas raras</text><g transform="translate(300 560) scale(0.95)">
+    <ellipse cx="0" cy="6" rx="70" ry="12" fill="#000" opacity=".22"/>
+    <path d="M-18 -92 L-22 0 M18 -92 L22 0 M-22 0 h-14 M22 0 h14" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-40 -170 L-72 -108" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-46" y="-200" width="92" height="120" rx="40" fill="#d8b77a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-20 -196 L0 -160 L20 -196 M0 -160 V-84" fill="none" stroke="#111" stroke-width="4"/>
+    <circle cx="-8" cy="-138" r="4" fill="#111"/><circle cx="-8" cy="-112" r="4" fill="#111"/>
+    <path d="M40 -170 L80 -128" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- LO ÚNICO: la lupa gigante -->
+    <path d="M80 -128 L104 -158" stroke="#5a3a1c" stroke-width="12" stroke-linecap="round"/>
+    <path d="M80 -128 L104 -158" fill="none" stroke="#111" stroke-width="3"/>
+    <circle cx="124" cy="-186" r="36" fill="#bfe7ff" fill-opacity=".75" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+    <path d="M106 -200 Q112 -212 126 -214" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <g transform="translate(0 -268)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -48 C-50 -120 50 -120 50 -48 Z" fill="#6b4a2b" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-50" y="-66" width="100" height="16" fill="#2b1d10" stroke="#111" stroke-width="4"/>
+      <ellipse cx="0" cy="-48" rx="98" ry="15" fill="#7d5733" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g><rect x="570" y="210" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(690 370) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -48 C-50 -120 50 -120 50 -48 Z" fill="#6b4a2b" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-50" y="-66" width="100" height="16" fill="#2b1d10" stroke="#111" stroke-width="4"/>
+      <ellipse cx="0" cy="-48" rx="98" ry="15" fill="#7d5733" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><text x="690" y="465" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Normal</text><rect x="840" y="210" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(960 370) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-36 -22 L-12 -14 M36 -22 L12 -14" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="-22" cy="0" r="5" fill="#111"/><circle cx="22" cy="0" r="5" fill="#111"/>
+      <rect x="-26" y="20" width="52" height="22" rx="6" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-26 31 H26 M-13 20 V42 M0 20 V42 M13 20 V42" stroke="#111" stroke-width="3"/>
+      <path d="M58 -40 Q50 -24 58 -18 Q66 -24 58 -40 Z" fill="#7cc8ff" stroke="#111" stroke-width="3"/>
+      <path d="M-50 -48 C-50 -120 50 -120 50 -48 Z" fill="#6b4a2b" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-50" y="-66" width="100" height="16" fill="#2b1d10" stroke="#111" stroke-width="4"/>
+      <ellipse cx="0" cy="-48" rx="98" ry="15" fill="#7d5733" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><text x="960" y="465" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Nervioso</text><rect x="1110" y="210" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1230 370) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="-24" cy="-2" r="6" fill="#111"/>
+      <circle cx="24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="24" cy="-2" r="6" fill="#111"/>
+      <ellipse cx="0" cy="36" rx="11" ry="14" fill="#111"/>
+      <path d="M-50 -48 C-50 -120 50 -120 50 -48 Z" fill="#6b4a2b" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-50" y="-66" width="100" height="16" fill="#2b1d10" stroke="#111" stroke-width="4"/>
+      <ellipse cx="0" cy="-48" rx="98" ry="15" fill="#7d5733" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><text x="1230" y="465" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Sorpresa</text><rect x="1380" y="210" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1500 370) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-34 -2 Q-22 -10 -10 -2" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-34 18 Q0 58 34 18 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-30 25 H30 M-17 18 V40 M-6 18 V46 M6 18 V46 M17 18 V40" stroke="#111" stroke-width="3"/>
+      <path d="M-50 -48 C-50 -120 50 -120 50 -48 Z" fill="#6b4a2b" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-50" y="-66" width="100" height="16" fill="#2b1d10" stroke="#111" stroke-width="4"/>
+      <ellipse cx="0" cy="-48" rx="98" ry="15" fill="#7d5733" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><text x="1500" y="465" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Pícaro</text><text x="580" y="560" font-size="24" fill="#111"><tspan font-weight="900">Solo él: </tspan>Su lupa gigante: por ella vemos los detalles (primer plano de objetos).</text><rect x="20" y="620" width="1760" height="500" rx="28" fill="#dff3f1" stroke="#111" stroke-width="3"/><text x="60" y="676" font-size="38" font-weight="900" fill="#111">B · POMPÓN</text><text x="60" y="714" font-size="24" fill="#333">Viajero curioso</text><g transform="translate(380 1080) scale(0.95)">
+    <ellipse cx="0" cy="6" rx="70" ry="12" fill="#000" opacity=".22"/>
+    <path d="M-18 -92 L-22 0 M18 -92 L22 0 M-22 0 h-14 M22 0 h14" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-40 -170 L-76 -132 M40 -170 L76 -132" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-46" y="-200" width="92" height="120" rx="40" fill="#2ec4b6" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- LO ÚNICO: bufanda larguísima que siempre flota -->
+    <path d="M-40 -205 Q0 -185 40 -205 L40 -186 Q0 -166 -40 -186 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-36 -196 C-90 -230 -130 -170 -190 -210 C-215 -226 -240 -205 -262 -222 L-256 -196 C-236 -180 -212 -202 -186 -186 C-126 -146 -86 -206 -36 -178 Z"
+          fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-70 -206 L-74 -182 M-110 -200 L-112 -176 M-150 -190 L-150 -166 M-190 -208 L-186 -186 M-226 -212 L-222 -190"
+          stroke="#e63946" stroke-width="12"/>
+    <path d="M-262 -222 l-14 -6 M-260 -210 l-16 0 M-256 -196 l-14 6" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+    <g transform="translate(0 -268)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="0" cy="-112" r="22" fill="#ffd23f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-70 -36 C-70 -125 70 -125 70 -36 Z" fill="#e63946" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-74" y="-54" width="148" height="26" rx="10" fill="#c1121f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -54 V-28 M-25 -54 V-28 M0 -54 V-28 M25 -54 V-28 M50 -54 V-28" stroke="#111" stroke-width="3"/></g></g><rect x="570" y="730" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(690 890) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="0" cy="-112" r="22" fill="#ffd23f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-70 -36 C-70 -125 70 -125 70 -36 Z" fill="#e63946" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-74" y="-54" width="148" height="26" rx="10" fill="#c1121f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -54 V-28 M-25 -54 V-28 M0 -54 V-28 M25 -54 V-28 M50 -54 V-28" stroke="#111" stroke-width="3"/></g><text x="690" y="985" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Normal</text><rect x="840" y="730" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(960 890) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-36 -22 L-12 -14 M36 -22 L12 -14" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="-22" cy="0" r="5" fill="#111"/><circle cx="22" cy="0" r="5" fill="#111"/>
+      <rect x="-26" y="20" width="52" height="22" rx="6" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-26 31 H26 M-13 20 V42 M0 20 V42 M13 20 V42" stroke="#111" stroke-width="3"/>
+      <path d="M58 -40 Q50 -24 58 -18 Q66 -24 58 -40 Z" fill="#7cc8ff" stroke="#111" stroke-width="3"/>
+      <circle cx="0" cy="-112" r="22" fill="#ffd23f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-70 -36 C-70 -125 70 -125 70 -36 Z" fill="#e63946" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-74" y="-54" width="148" height="26" rx="10" fill="#c1121f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -54 V-28 M-25 -54 V-28 M0 -54 V-28 M25 -54 V-28 M50 -54 V-28" stroke="#111" stroke-width="3"/></g><text x="960" y="985" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Nervioso</text><rect x="1110" y="730" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1230 890) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="-24" cy="-2" r="6" fill="#111"/>
+      <circle cx="24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="24" cy="-2" r="6" fill="#111"/>
+      <ellipse cx="0" cy="36" rx="11" ry="14" fill="#111"/>
+      <circle cx="0" cy="-112" r="22" fill="#ffd23f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-70 -36 C-70 -125 70 -125 70 -36 Z" fill="#e63946" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-74" y="-54" width="148" height="26" rx="10" fill="#c1121f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -54 V-28 M-25 -54 V-28 M0 -54 V-28 M25 -54 V-28 M50 -54 V-28" stroke="#111" stroke-width="3"/></g><text x="1230" y="985" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Sorpresa</text><rect x="1380" y="730" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1500 890) scale(0.82)"><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-34 -2 Q-22 -10 -10 -2" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-34 18 Q0 58 34 18 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-30 25 H30 M-17 18 V40 M-6 18 V46 M6 18 V46 M17 18 V40" stroke="#111" stroke-width="3"/>
+      <circle cx="0" cy="-112" r="22" fill="#ffd23f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M-70 -36 C-70 -125 70 -125 70 -36 Z" fill="#e63946" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-74" y="-54" width="148" height="26" rx="10" fill="#c1121f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-50 -54 V-28 M-25 -54 V-28 M0 -54 V-28 M25 -54 V-28 M50 -54 V-28" stroke="#111" stroke-width="3"/></g><text x="1500" y="985" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Pícaro</text><text x="580" y="1080" font-size="24" fill="#111"><tspan font-weight="900">Solo él: </tspan>Su bufanda eterna: siempre flota, aunque no haya viento.</text><rect x="20" y="1140" width="1760" height="500" rx="28" fill="#fde8d4" stroke="#111" stroke-width="3"/><text x="60" y="1196" font-size="38" font-weight="900" fill="#111">C · CHISPA</text><text x="60" y="1234" font-size="24" fill="#333">Inventora que lo prueba todo</text><g transform="translate(300 1600) scale(0.82)">
+    <ellipse cx="0" cy="6" rx="70" ry="12" fill="#000" opacity=".22"/>
+    <path d="M-18 -92 L-22 0 M18 -92 L22 0 M-22 0 h-14 M22 0 h14" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M-40 -170 L-78 -140 M40 -170 L66 -112" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-46" y="-200" width="92" height="120" rx="40" fill="#f77f00" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="-22" y="-150" width="44" height="30" rx="6" fill="#ffb347" stroke="#111" stroke-width="4"/>
+    <path d="M-10 -150 V-166 M6 -150 L12 -168" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+    <!-- LO ÚNICO: antena con bombilla que se enciende con cada idea -->
+    <path d="M66 -112 l12 -6 M66 -112 l4 12" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    <g transform="translate(0 -268)">
+      <path d="M8 -66 Q20 -100 6 -128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="6" cy="-142" r="26" fill="#fff6b0" opacity=".6"/>
+      <circle cx="6" cy="-142" r="15" fill="#ffd60a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-69 -32 Q0 -46 69 -32" fill="none" stroke="#333" stroke-width="12"/>
+      <circle cx="-26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-31" cy="-46" r="6" fill="#bff5ee"/>
+      <circle cx="26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="-46" r="6" fill="#bff5ee"/></g></g><rect x="570" y="1250" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(690 1410) scale(0.82)">
+      <path d="M8 -66 Q20 -100 6 -128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="6" cy="-142" r="26" fill="#fff6b0" opacity=".6"/>
+      <circle cx="6" cy="-142" r="15" fill="#ffd60a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-22" cy="0" r="7" fill="#111"/><circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-14 30 Q0 40 14 30" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <path d="M-69 -32 Q0 -46 69 -32" fill="none" stroke="#333" stroke-width="12"/>
+      <circle cx="-26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-31" cy="-46" r="6" fill="#bff5ee"/>
+      <circle cx="26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="-46" r="6" fill="#bff5ee"/></g><text x="690" y="1505" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Normal</text><rect x="840" y="1250" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(960 1410) scale(0.82)">
+      <path d="M8 -66 Q20 -100 6 -128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="6" cy="-142" r="26" fill="#fff6b0" opacity=".6"/>
+      <circle cx="6" cy="-142" r="15" fill="#ffd60a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-36 -22 L-12 -14 M36 -22 L12 -14" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="-22" cy="0" r="5" fill="#111"/><circle cx="22" cy="0" r="5" fill="#111"/>
+      <rect x="-26" y="20" width="52" height="22" rx="6" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-26 31 H26 M-13 20 V42 M0 20 V42 M13 20 V42" stroke="#111" stroke-width="3"/>
+      <path d="M58 -40 Q50 -24 58 -18 Q66 -24 58 -40 Z" fill="#7cc8ff" stroke="#111" stroke-width="3"/>
+      <path d="M-69 -32 Q0 -46 69 -32" fill="none" stroke="#333" stroke-width="12"/>
+      <circle cx="-26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-31" cy="-46" r="6" fill="#bff5ee"/>
+      <circle cx="26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="-46" r="6" fill="#bff5ee"/></g><text x="960" y="1505" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Nervioso</text><rect x="1110" y="1250" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1230 1410) scale(0.82)">
+      <path d="M8 -66 Q20 -100 6 -128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="6" cy="-142" r="26" fill="#fff6b0" opacity=".6"/>
+      <circle cx="6" cy="-142" r="15" fill="#ffd60a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="-24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="-24" cy="-2" r="6" fill="#111"/>
+      <circle cx="24" cy="-4" r="17" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><circle cx="24" cy="-2" r="6" fill="#111"/>
+      <ellipse cx="0" cy="36" rx="11" ry="14" fill="#111"/>
+      <path d="M-69 -32 Q0 -46 69 -32" fill="none" stroke="#333" stroke-width="12"/>
+      <circle cx="-26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-31" cy="-46" r="6" fill="#bff5ee"/>
+      <circle cx="26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="-46" r="6" fill="#bff5ee"/></g><text x="1230" y="1505" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Sorpresa</text><rect x="1380" y="1250" width="240" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="3"/><g transform="translate(1500 1410) scale(0.82)">
+      <path d="M8 -66 Q20 -100 6 -128" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="6" cy="-142" r="26" fill="#fff6b0" opacity=".6"/>
+      <circle cx="6" cy="-142" r="15" fill="#ffd60a" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/><circle cx="0" cy="0" r="70" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/>
+      <path d="M-34 -2 Q-22 -10 -10 -2" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+      <circle cx="22" cy="0" r="7" fill="#111"/>
+      <path d="M-34 18 Q0 58 34 18 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      <path d="M-30 25 H30 M-17 18 V40 M-6 18 V46 M6 18 V46 M17 18 V40" stroke="#111" stroke-width="3"/>
+      <path d="M-69 -32 Q0 -46 69 -32" fill="none" stroke="#333" stroke-width="12"/>
+      <circle cx="-26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="-31" cy="-46" r="6" fill="#bff5ee"/>
+      <circle cx="26" cy="-40" r="20" fill="#2a9d8f" stroke="#111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="21" cy="-46" r="6" fill="#bff5ee"/></g><text x="1500" y="1505" text-anchor="middle" font-size="24" font-weight="700" fill="#111">Pícaro</text><text x="580" y="1600" font-size="24" fill="#111"><tspan font-weight="900">Solo ella: </tspan>Su antena con bombilla: se enciende cuando se le ocurre algo.</text></svg>
