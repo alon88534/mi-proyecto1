@@ -135,7 +135,8 @@ pj.forEach((p, i) => {
 });
 svg += '</svg>';
 
-(async () => {
+module.exports = { cuerpo, headSVG, cara };
+if (require.main === module) (async () => {
   const b = await chromium.launch();
   const pg = await b.newPage({ viewport: { width: W, height: FILA * 3 + 90 }, deviceScaleFactor: 1 });
   await pg.setContent(`<html><body style="margin:0">${svg}</body></html>`);
